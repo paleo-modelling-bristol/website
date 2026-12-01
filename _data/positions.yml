@@ -5,12 +5,12 @@
   tags: ["Visitors"]
   apply_url: "#"
   deadline: "No deadline"
-- title: "Postdoctoral Research Associate — Fig Text Project"
-  description: "Fig text fig text fig text fig text fig text fig text brief description of the postdoc position and research focus."
+- title: "Senior Research Associate in Climate Modelling"
+  description: "Join the EU-funded Past2Future project at the University of Bristol to run and analyse UKCM2 simulations, using historical and palaeoclimate evidence to tune the model and inform future climate projections."
   status: open
-  tags: ["Postdoc", "2 years"]
-  apply_url: "#"
-  deadline: "Feb 00, 2026"
+  tags: ["Postdoc", "Past2Future"]
+  apply_url: "https://www.bristol.ac.uk/jobs/find/details/?jobId=392561&jobTitle=Senior%20Research%20Associate%20in%20Climate%20Modelling"
+  deadline: "4 January 2027, 23:59 UK time"
 - title: "Master's Project — Fig Text Topic"
   description: "Fig text fig text fig text fig text brief description of the master's project."
   status: closed
