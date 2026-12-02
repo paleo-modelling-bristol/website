@@ -21,6 +21,13 @@
 # under the letter after "- " (e.g. "src"). Mixing indentation levels breaks
 # this whole file and takes the entire site down, not just this page.
 
+- title: "Christmas Dinner at the Clifton Sausage"
+  date: "December 2026"
+  tag: social
+  images:
+    - src: /assets/images/socials/christmas-dinner-2026.jpg
+      caption: "Group Christmas dinner at the Clifton Sausage"
+
 - title: "Chenmin's Leaving Drink & Leaving Hotpot Party"
   date: "Oct 2026"
   tag: social
