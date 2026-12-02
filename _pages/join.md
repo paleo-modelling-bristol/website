@@ -11,12 +11,6 @@ permalink: /join/
 <div class="content">
 
   <div class="join-section">
-    <!-- TODO: replace with a real intro paragraph -->
-    <p>Fig text fig text fig text fig text fig text fig text fig text fig text fig text fig text fig text fig text fig text fig text fig text fig text fig text fig text.</p>
-    <p>Fig text fig text fig text fig text fig text fig text fig text fig text fig text fig text fig text fig text.</p>
-  </div>
-
-  <div class="join-section">
     <div class="section-label">Open Positions</div>
     <div class="positions">
       {% for position in site.data.positions %}
@@ -39,21 +33,6 @@ permalink: /join/
         </div>
       </div>
       {% endfor %}
-    </div>
-  </div>
-
-  <div class="join-section">
-    <div class="section-label">Get in Touch</div>
-    <div class="contact-box">
-      <p>Fig text fig text fig text fig text fig text fig text if you have questions about opportunities in the group, feel free to reach out directly.</p>
-      <div class="contact-links">
-        <a class="contact-link" href="mailto:{{ site.contact_email }}">
-          <i class="ti ti-mail"></i> {{ site.contact_email }}
-        </a>
-        <a class="contact-link" href="#">
-          <i class="ti ti-map-pin"></i> Fig Text Building, University of Bristol
-        </a>
-      </div>
     </div>
   </div>
 
