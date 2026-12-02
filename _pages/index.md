@@ -65,6 +65,9 @@ title: "Home"
       <div class="news-content">
         <h4>{{ item.title }}</h4>
         <p>{{ item.description }}</p>
+        {% if item.link and item.link_text %}
+        <a class="card-link" href="{{ item.link | relative_url | escape }}">{{ item.link_text | escape }} <i class="ti ti-arrow-right" aria-hidden="true"></i></a>
+        {% endif %}
       </div>
     </div>
     {% endfor %}
