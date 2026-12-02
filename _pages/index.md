@@ -66,7 +66,12 @@ title: "Home"
         <h4>{{ item.title }}</h4>
         <p>{{ item.description }}</p>
         {% if item.link and item.link_text %}
-        <a class="card-link" href="{{ item.link | relative_url | escape }}">{{ item.link_text | escape }} <i class="ti ti-arrow-right" aria-hidden="true"></i></a>
+        {% assign news_url = item.link %}
+        {% assign first_character = news_url | slice: 0 %}
+        {% if first_character == '/' %}
+          {% assign news_url = news_url | relative_url %}
+        {% endif %}
+        <a class="card-link" href="{{ news_url | escape }}">{{ item.link_text | escape }} <i class="ti ti-arrow-right" aria-hidden="true"></i></a>
         {% endif %}
       </div>
     </div>
