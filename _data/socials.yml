@@ -135,13 +135,3 @@
     - src: /assets/images/socials/CNY_2024_4.jpeg
       caption: ""
       height: 220
-
-- title: "Field Trip — Fig Text Location"
-  date: "Jun 2024"
-  tag: fieldwork
-  images:
-    - { placeholder: true, height: 210 }
-    - { placeholder: true, height: 180 }
-    - { placeholder: true, height: 160 }
-    - { placeholder: true, height: 240 }
-    - { placeholder: true, height: 190 }
